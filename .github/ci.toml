@@ -1,0 +1,7 @@
+# Réglages de ci-verif. Syntaxe Python et shell, unités systemd et secrets : contrôles de base.
+[[python]]
+nom = "tests"
+requirements = ["requirements.txt"]
+paquets = ["pytest", "httpx"]
+commandes = ["python -m pytest tests -q"]
+entrees = ["github_gateway/**", "tests/**", "deploy/*.py", "requirements.txt"]
